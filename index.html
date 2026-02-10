@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Predicción diaria 🔮</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <h1>🔮 Predicción diaria</h1>
+
+    <select id="signo">
+      <option value="">Elige tu signo</option>
+      <option>Aries</option><option>Tauro</option><option>Géminis</option>
+      <option>Cáncer</option><option>Leo</option><option>Virgo</option>
+      <option>Libra</option><option>Escorpio</option><option>Sagitario</option>
+      <option>Capricornio</option><option>Acuario</option><option>Piscis</option>
+    </select>
+
+    <button onclick="verPrediccion()">✨ Ver predicción</button>
+
+    <div id="contadorExtras"></div>
+
+    <div class="card">
+      <img id="imagen" src="" alt="">
+      <div id="resultado"></div>
+    </div>
+
+    <button class="ad" onclick="verAnuncio()">🎥 Ver anuncio y ganar predicción</button>
+
+    <div id="anuncio">📺 Anuncio ficticio...</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
